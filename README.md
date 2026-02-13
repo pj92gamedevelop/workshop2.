@@ -1,4 +1,4 @@
-Workshop 2.  
+Workshop 2. 
 
 1. Created simple html containing the elements requested, i.e. Header, main section, table, form, footer,
 
